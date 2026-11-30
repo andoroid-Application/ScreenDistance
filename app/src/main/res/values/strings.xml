@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">画面距離モニター</string>
+    <string name="subtitle">画面に近づきすぎたらポップアップでお知らせします</string>
+    <string name="enable_monitor">監視をオンにする</string>
+    <string name="live_label">現在の距離</string>
+    <string name="live_idle">--</string>
+    <string name="live_value">%1$d cm</string>
+    <string name="live_far">顔が検出されません</string>
+    <string name="threshold_label">警告を出す距離</string>
+    <string name="cm_value">%1$d cm</string>
+    <string name="calib_label">キャリブレーション（目の幅に合わせて調整）</string>
+    <string name="calib_value">%1$d %%</string>
+    <string name="mode_label">計測方式</string>
+    <string name="mode_camera">フロントカメラ（cm単位で測定）</string>
+    <string name="mode_proximity">近接センサー（近づいたか/2段階）</string>
+    <string name="hud_label">現在の距離を画面に常時表示</string>
+    <string name="overlay_ok">オーバーレイ権限: 許可済み</string>
+    <string name="overlay_ng">オーバーレイ権限: 未許可</string>
+    <string name="overlay_button">オーバーレイを許可する</string>
+    <string name="battery_button">バッテリー最適化を除外</string>
+    <string name="notes">メモ: カメラ方式を使うときは、最初に 30cm の位置で顔を見せた状態で、表示距離が 30 になるようにキャリブレーションを調整してください。ポップアップは 8 秒ごとに 1 回まで、連続通知にならないよう制御されます。</string>
+    <string name="popup_text">画面に近づきすぎです (%1$d cm)</string>
+    <string name="hud_text">%1$d cm</string>
+    <string name="need_camera">カメラ権限が必要です</string>
+    <string name="notif_title">画面距離モニター</string>
+    <string name="notif_waiting">計測待機中</string>
+    <string name="notif_distance">現在の距離 %1$d cm</string>
+    <string name="notif_no_proximity">近接センサーが利用できません</string>
+    <string name="notif_camera_error">フロントカメラを起動できません</string>
+    <string name="channel_name">距離監視</string>
+</resources>

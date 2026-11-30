@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">逕ｻ髱｢霍晞屬繝｢繝九ち繝ｼ</string>
+    <string name="subtitle">逕ｻ髱｢縺ｫ霑代▼縺阪☆縺弱◆繧峨・繝・・繧｢繝・・縺ｧ遏･繧峨○縺ｾ縺・/string>
+    <string name="enable_monitor">逶｣隕悶ｒ繧ｪ繝ｳ縺ｫ縺吶ｋ</string>
+    <string name="live_label">迴ｾ蝨ｨ縺ｮ霍晞屬</string>
+    <string name="live_idle">窶・/string>
+    <string name="live_value">%1$d cm</string>
+    <string name="live_far">鬘斐′隕九▽縺九ｊ縺ｾ縺帙ｓ</string>
+    <string name="threshold_label">隴ｦ蜻翫ｒ蜃ｺ縺呵ｷ晞屬</string>
+    <string name="cm_value">%1$d cm</string>
+    <string name="calib_label">繧ｭ繝｣繝ｪ繝悶Ξ繝ｼ繧ｷ繝ｧ繝ｳ・亥ｮ滓ｸｬ縺ｫ蜷医ｏ縺帙※隱ｿ謨ｴ・・/string>
+    <string name="calib_value">%1$d %%</string>
+    <string name="mode_label">貂ｬ螳壽婿豕・/string>
+    <string name="mode_camera">繝輔Ο繝ｳ繝医き繝｡繝ｩ・郁ｷ晞屬繧呈焚蛟､縺ｧ謗ｨ螳夲ｼ・/string>
+    <string name="mode_proximity">霑第磁繧ｻ繝ｳ繧ｵ繝ｼ・郁ｿ代＞・城□縺・・2蛟､・・/string>
+    <string name="hud_label">迴ｾ蝨ｨ縺ｮ霍晞屬繧堤判髱｢縺ｫ蟶ｸ譎り｡ｨ遉ｺ</string>
+    <string name="overlay_ok">繧ｪ繝ｼ繝舌・繝ｬ繧､陦ｨ遉ｺ: 險ｱ蜿ｯ貂医∩</string>
+    <string name="overlay_ng">繧ｪ繝ｼ繝舌・繝ｬ繧､陦ｨ遉ｺ: 譛ｪ險ｱ蜿ｯ</string>
+    <string name="overlay_button">繧ｪ繝ｼ繝舌・繝ｬ繧､繧定ｨｱ蜿ｯ縺吶ｋ</string>
+    <string name="battery_button">繝舌ャ繝・Μ繝ｼ譛驕ｩ蛹悶°繧蛾勁螟・/string>
+    <string name="notes">繝｡繝｢: 繧ｫ繝｡繝ｩ譁ｹ蠑上・譏弱ｋ縺輔ｄ隗貞ｺｦ縺ｧ謨ｰ蛟､縺後・繧後∪縺吶・0cm 縺ｮ菴咲ｽｮ縺ｧ鬘斐ｒ蝗ｺ螳壹＠縲∬｡ｨ遉ｺ蛟､縺・30 縺ｫ縺ｪ繧九ｈ縺・く繝｣繝ｪ繝悶Ξ繝ｼ繧ｷ繝ｧ繝ｳ繧貞粋繧上○縺ｦ縺上□縺輔＞縲ゅ・繝・・繧｢繝・・縺ｯ 8 遘帝俣髫斐〒譛螟ｧ 1 蝗槭・ 遘偵〒閾ｪ蜍慕噪縺ｫ豸医∴縺ｾ縺吶・/string>
+    <string name="popup_text">逕ｻ髱｢縺ｫ霑代☆縺弱∪縺兔n%1$d cm</string>
+    <string name="hud_text">%1$d cm</string>
+    <string name="need_camera">繧ｫ繝｡繝ｩ讓ｩ髯舌′蠢・ｦ√〒縺・/string>
+    <string name="notif_title">逕ｻ髱｢霍晞屬繝｢繝九ち繝ｼ</string>
+    <string name="notif_waiting">蠕・ｩ滉ｸｭ</string>
+    <string name="notif_distance">迴ｾ蝨ｨ %1$d cm</string>
+    <string name="notif_no_proximity">霑第磁繧ｻ繝ｳ繧ｵ繝ｼ縺瑚ｦ九▽縺九ｊ縺ｾ縺帙ｓ</string>
+    <string name="notif_camera_error">繝輔Ο繝ｳ繝医き繝｡繝ｩ繧定ｵｷ蜍輔〒縺阪∪縺帙ｓ</string>
+    <string name="channel_name">霍晞屬逶｣隕・/string>
+</resources>
